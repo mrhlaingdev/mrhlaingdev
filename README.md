@@ -1,29 +1,44 @@
 # Hi there, I'm Win Hlaing Tun 👋 (mrhlaingdev)
 
-I am a **Video Editor & Digital Creator** who loves bridging the gap between storytelling and technology. With a foundational background in web development, I bring a unique, tech-savvy perspective to video production and digital creation.
+I am an **AI Builder, Web Developer & Digital Creator** bridging the gap between interactive technology and visual storytelling. By combining AI-driven development workflows with post-production skills, I build high-performing web products and create engaging visual content with speed and precision.
 
 ---
-
-### 🎬 Video Editing & Post-Production
-- ✂️ Specialized in high-retention short-form content (Reels/TikToks/Shorts) and long-form video stories.
-- 🎨 Skilled in engaging motion graphics, sound design, and color grading.
-- 🛠️ **Tools:** Adobe Premiere Pro, CapCut (Desktop), Canva, Photoshop.
 
 ### 💻 Web Development & Tech Skills
-- 🌐 Experienced in building interactive front-end web portals (React, TypeScript, Tailwind CSS).
-- 🤖 Passionate about using AI automation tools (Bolt.new, GitHub, Supabase) to speed up workflows.
-- 🎯 Always ready to transition between tech projects and video creation seamlessly.
-
-### 📁 Featured Video Projects / Portfolio
-- 🎥 [Project Name 1](Your Video Link) - Describe your video type (e.g., Tech Product Promo)
-- 📱 [Project Name 2](Your Video Link) - (e.g., Social Media Short-form Video)
+* 🤖 **AI-Powered Development (AI Builder):** Utilizing cutting-edge AI tools (Cursor, Bolt.new, Gemini API) to build, prototype, and scale modern web applications with high efficiency.
+* 🌐 **Front-End Development:** React.js, Next.js, TypeScript, Tailwind CSS
+* ⚡ **Tools & Infrastructure:** Git/GitHub, EmailJS, Supabase, Vercel
 
 ---
 
-### 📫 Connect with me:
-- 💼 LinkedIn: [Your LinkedIn Profile URL]
-- 📧 Email: [Your Email Address]
+### 🏆 Milestones & Achievements
+* 🎯 **Talent OS:** Reached **Level 5** — A milestone highlighting a strong foundation in professional growth, discipline, and expanding technical capability.
 
+---
+
+### 🎬 Video Editing & Digital Creation
+* ✂️ **High-Retention Content:** Specialized in short-form videos (Reels, TikToks, Shorts) and structured long-form visual stories.
+* 🎨 **Visual & Audio Editing:** Motion graphics, precise audio design, color grading, and custom thumbnail creation.
+* 🛠️ **Production Tools:** Adobe Premiere Pro, CapCut (Desktop), Photoshop, Canva
+
+---
+
+### 📁 Featured Projects & Works
+
+#### 🌐 Web Applications
+* 💻 **[Personal Portfolio Website](https://github.com/mrhlaingdev/MR-HLAING-PORTFOLIO)** — Interactive Next.js & Tailwind CSS portfolio integrated with EmailJS.
+
+---
+
+### 📫 Connect with Me
+
+* 💼 **LinkedIn:** [Win Hlaing Tun](https://www.linkedin.com/in/win-hlaing-tun-0436a8416/)
+* 📧 **Email:** [winhlaingt760@gmail.com](mailto:winhlaingt760@gmail.com)
+* 🐙 **GitHub:** [@mrhlaingdev](https://github.com/mrhlaingdev)
+
+---
+
+*⚡ "Let’s build something memorable — open to collaboration, freelance projects, and creative execution."*
 <!--
 **mrhlaingdev/mrhlaingdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
